@@ -1,12 +1,12 @@
 [🇧🇷 Português](README.md) · 🇺🇸 English
 
-# Pomar Harvest
+# Pomar Apps
 
 All your apps full screen, in pages, with folders, type-to-search and an edit mode.
 
-Part of **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, which brings the Mac way of working to any computer running Ubuntu 24.04, especially old Macs. Development happens in `pomar-os`; this repository is a copy synced on every release, for anyone who wants to study or reuse just this program. The interface is in Brazilian Portuguese (in Pomar OS this app is called **Colheita**).
+Part of **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, which brings the Mac way of working to any computer running Ubuntu 24.04, especially old Macs. Development happens in `pomar-os`; this repository is a copy synced on every release, for anyone who wants to study or reuse just this program. The interface is in Brazilian Portuguese (in Pomar OS this app is called **Apps**).
 
-![Harvest](https://raw.githubusercontent.com/Pomar-OS/pomar-os/main/docs/imagens/colheita.webp)
+![Apps](https://raw.githubusercontent.com/Pomar-OS/pomar-os/main/docs/imagens/apps.webp)
 
 ## What it does
 
@@ -16,6 +16,9 @@ Part of **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, which brings the M
 - Hold an icon (or the Option key) to make the icons jiggle; the X removes apps you installed
 - A blue dot marks new apps until they are first opened; drag an app to the Dock to add it there
 - Opens with a four-finger pinch on the trackpad or from its Dock icon
+- Category folders like the macOS Tahoe Apps view: Productivity & Finance, Creativity, Entertainment, Utilities…
+- New apps land in the right folder on their own, with the blue dot
+- Right-click empty space ▸ Organize by Category, keeping your own folders
 
 ## Shortcuts
 

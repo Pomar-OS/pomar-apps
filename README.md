@@ -1,12 +1,12 @@
 🇧🇷 Português · [🇺🇸 English](README.en.md)
 
-# Pomar Colheita
+# Pomar Apps
 
 Todos os apps em tela cheia, em páginas, com pastas, busca ao digitar e modo de edição.
 
 Faz parte do **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, que dá o jeito do Mac a qualquer computador com Ubuntu 24.04, principalmente aos Macs antigos. O desenvolvimento acontece no `pomar-os`; este repositório é uma cópia sincronizada a cada versão, para quem quer estudar ou reaproveitar só este programa.
 
-![Colheita](https://raw.githubusercontent.com/Pomar-OS/pomar-os/main/docs/imagens/colheita.webp)
+![Apps](https://raw.githubusercontent.com/Pomar-OS/pomar-os/main/docs/imagens/apps.webp)
 
 ## O que faz
 
@@ -16,6 +16,9 @@ Faz parte do **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, que dá o jei
 - Segurar um ícone (ou a tecla Option) faz os ícones tremerem; o X remove os apps que você instalou
 - Ponto azul nos apps novos até a primeira abertura; arrastar para a Dock adiciona o app nela
 - Abre com a pinça de quatro dedos no trackpad ou pelo ícone na Dock
+- Pastas por categoria, como a vista Apps do macOS Tahoe: Produtividade e Finanças, Criatividade, Entretenimento, Utilitários…
+- Apps novos entram sozinhos na pasta certa, com o ponto azul
+- Botão direito no vazio ▸ Organizar por Categorias, sem mexer nas suas pastas
 
 ## Atalhos
 
